@@ -1,0 +1,8 @@
+.env
+_pycache_
+.venv
+__pycache__
+env/
+.qodo
+tmp_packages
+tmp
